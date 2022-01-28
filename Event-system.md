@@ -1,7 +1,7 @@
 Event system
 
 ```mermaid
-graph TD;
+graph LR;
     M[Mouse]-->|ClickDn| S{Scene};
     M[Mouse]-->|ClickUp| S;
     K[Keyboard]-->|KeyDn_A| S;
