@@ -2,9 +2,7 @@ Event system
 
 ```mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+    M[Mouse]-->S[Scene];
+    K[Keyboard]-->S[Scene];
 ```
 
