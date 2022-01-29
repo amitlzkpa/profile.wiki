@@ -38,7 +38,6 @@ stateDiagram-v2
 ```
 
 ```mermaid
-
 stateDiagram-v2
     state PageSmall {
         state Layout[1263px-] {
