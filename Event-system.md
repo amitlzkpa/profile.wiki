@@ -1,5 +1,5 @@
 
-Event system
+# Event system
 
 ```mermaid
 graph LR
@@ -12,12 +12,12 @@ graph LR
 ```
 
 
-Widget Grid
+# Widget Grid
 
 ```mermaid
 stateDiagram
     state PageFull {
-        state Layout[1263px+] {
+        state Layout[1264px+] {
             A
             B
             C
@@ -41,7 +41,7 @@ stateDiagram
 ```mermaid
 stateDiagram
     state PageSmall {
-        state Layout[1263px-] {
+        state Layout[1264px-] {
             A
             B
             note left of A
@@ -51,5 +51,47 @@ stateDiagram
                 6-12
             end note
         }
+    }
+```
+
+# Classes
+
+Interactables
+
+```mermaid
+classDiagram
+    Interactable <|-- V3D
+    Interactable <|-- V2D
+    Interactable <|-- PieChart
+
+    class Interactable {
+        - Map _localSettings
+        - Map _globalSettings
+        - Map _positionSettings
+        - Layout _layout
+
+        - init()
+        - render()
+
+        + initialize()
+        + update()
+    }
+
+    class V3D{
+        - WebGLRenderer scene
+        + colourElements()
+        + setSelectedElement()
+    }
+
+    class V2D{
+        - Canvas canvas
+        + colourElements()
+        + setSelectedElement()
+    }
+
+    class PieChart{
+        - SVGElement node
+        + colourElements()
+        + setSelectedElement()
     }
 ```
