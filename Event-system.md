@@ -1,3 +1,4 @@
+
 Event system
 
 ```mermaid
@@ -14,7 +15,7 @@ graph LR
 Widget Grid
 
 ```mermaid
-stateDiagram-v2
+stateDiagram
     state PageFull {
         state Layout[1263px+] {
             A
@@ -38,7 +39,7 @@ stateDiagram-v2
 ```
 
 ```mermaid
-stateDiagram-v2
+stateDiagram
     state PageSmall {
         state Layout[1263px-] {
             A
