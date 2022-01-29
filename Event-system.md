@@ -66,7 +66,7 @@ classDiagram
         - Map _localSettings
         - Map _globalSettings
         - Map _positionSettings
-        - Layout _layout
+        - InteractionOrchestrator[] _intOrcs
 
         - init()
         - render()
