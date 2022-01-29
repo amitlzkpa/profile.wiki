@@ -71,8 +71,9 @@ classDiagram
         - init()
         - render()
 
-        + initialize()
-        + update()
+        + initializeInteractable()
+
+        + updateState()
     }
 
     class V3D{
