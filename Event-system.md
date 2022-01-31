@@ -94,3 +94,32 @@ classDiagram
         + setSelectedElement()
     }
 ```
+
+Widget  
+
+```mermaid
+classDiagram
+    Widget
+
+    class Widget {
+        - EvtHistory[] eventHistory
+        - Map _settings
+
+        - init()
+        - render()
+    }
+```
+
+Event
+```mermaid
+classDiagram
+    Event
+
+    class Event {
+        - DateTime timestamp
+        - string uuid
+        - string parent
+
+        - Map data
+    }
+```
